@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mad Libs Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="mad-libs-container">
+        <header>
+            <h1>Mad Libs</h1>
+            <p>Enter words to generate a ridiculous story.</p>
+        </header>
+
+        <section id="form-section">
+            <form id="mad-libs-form">
+                <div class="input-grid">
+                    <div class="input-group">
+                        <label for="adjective1">Adjective</label>
+                        <input type="text" id="adjective1" placeholder="e.g. slimy" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="noun1">Noun</label>
+                        <input type="text" id="noun1" placeholder="e.g. dinosaur" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="verb1">Verb (Past Tense)</label>
+                        <input type="text" id="verb1" placeholder="e.g. jumped" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="adverb">Adverb</label>
+                        <input type="text" id="adverb" placeholder="e.g. quickly" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="adjective2">Adjective</label>
+                        <input type="text" id="adjective2" placeholder="e.g. shiny" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="noun2">Noun</label>
+                        <input type="text" id="noun2" placeholder="e.g. spaceship" required>
+                    </div>
+                </div>
+                <button type="submit" id="generate-btn">Generate Story</button>
+            </form>
+        </section>
+
+        <section id="story-section" class="hidden">
+            <div class="story-box" id="story-output">
+                <!-- Story will be injected here -->
+            </div>
+            <button id="reset-btn">Create Another</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
